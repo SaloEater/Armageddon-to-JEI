@@ -66,6 +66,22 @@ description='''${mod_description}'''
     ordering="NONE"
     side="BOTH"
 
+# JEI dependency
+[[dependencies.${mod_id}]]
+    modId="jei"
+    mandatory=true
+    versionRange="[15.2.0,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+# Armageddon dependency
+[[dependencies.${mod_id}]]
+    modId="armageddon_mod"
+    mandatory=true
+    versionRange="[2.0.10,)"
+    ordering="AFTER"
+    side="BOTH"
+
 # Features are specific properties of the game environment, that you may want to declare you require. This example declares
 # that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't
 # stop your mod loading on the server for example.
