@@ -1,5 +1,6 @@
 {
   "bag_item": "armageddon_mod:zoranth_treasure_bag",
+  "summon_item": "armageddon_mod:fiery_wither_skull",
   "drops": [
     {
       "item": "armageddon_mod:zoranths_hand",

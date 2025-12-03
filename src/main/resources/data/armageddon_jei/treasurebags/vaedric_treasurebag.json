@@ -1,5 +1,6 @@
 {
   "bag_item": "armageddon_mod:vaedric_treasure_bag",
+  "summon_item": "armageddon_mod:wanderers_fallen_shard",
   "drops": [
     {
       "item": "armageddon_mod:the_lost_voidblade",

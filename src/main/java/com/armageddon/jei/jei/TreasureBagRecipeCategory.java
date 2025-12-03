@@ -65,11 +65,16 @@ public class TreasureBagRecipeCategory implements IRecipeCategory<TreasureBagRec
     public void setRecipe(IRecipeLayoutBuilder builder, TreasureBagRecipe recipe, IFocusGroup focuses) {
         // Input: The treasure bag itself
         builder.addSlot(RecipeIngredientRole.INPUT, 10, 10).addItemStack(recipe.getBagItem());
+        // Input: The summoning item
+        ItemStack summonItem = recipe.getSummonItem();
+        if (!summonItem.isEmpty()) {
+            builder.addSlot(RecipeIngredientRole.INPUT, 10, 28).addItemStack(summonItem);
+        }
 
         // Outputs: All possible drops
         List<TreasureBagDrop> drops = recipe.getDrops();
 
-        int x = 40;
+        int x = 46;
         int y = 10;
         int slotSize = 18;
         int slotsPerRow = 7;

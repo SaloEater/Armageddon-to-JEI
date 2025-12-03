@@ -1,5 +1,6 @@
 {
   "bag_item": "armageddon_mod:goblin_lord_treasure_bagg",
+  "summon_item": "armageddon_mod:strange_coin",
   "drops": [
     {
       "item": "minecraft:golden_apple",

@@ -1,5 +1,6 @@
 {
   "bag_item": "armageddon_mod:eldorath_treasure_bag",
+  "summon_item": "armageddon_mod:builder_stone",
   "drops": [
     {
       "item": "armageddon_mod:the_worldshaper_axe",

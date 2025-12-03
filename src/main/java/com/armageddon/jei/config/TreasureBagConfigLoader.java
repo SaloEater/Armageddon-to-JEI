@@ -167,6 +167,7 @@ public class TreasureBagConfigLoader {
 
     private static TreasureBagData parseConfig(JsonObject json) {
         ResourceLocation bagItem = new ResourceLocation(json.get("bag_item").getAsString());
+        ResourceLocation summonItem = json.has("summon_item") ? new ResourceLocation(json.get("summon_item").getAsString()): null;
 
         List<TreasureBagDrop> drops = new ArrayList<>();
         JsonArray dropsArray = json.getAsJsonArray("drops");
@@ -191,7 +192,7 @@ public class TreasureBagConfigLoader {
                           filteredCount, totalDrops, bagItem);
         }
 
-        return new TreasureBagData(bagItem, drops);
+        return new TreasureBagData(bagItem, summonItem, drops);
     }
 
     private static boolean shouldIncludeDrop(TreasureBagDrop drop) {

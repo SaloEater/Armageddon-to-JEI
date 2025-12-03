@@ -1,5 +1,6 @@
 {
   "bag_item": "armageddon_mod:iron_colossus_treasure_bag",
+  "summon_item": "armageddon_mod:iron_remote",
   "drops": [
     {
       "item": "armageddon_mod:iron_colossus_arm",

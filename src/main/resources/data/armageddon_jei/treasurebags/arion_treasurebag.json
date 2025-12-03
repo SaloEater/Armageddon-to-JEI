@@ -1,5 +1,6 @@
 {
   "bag_item": "armageddon_mod:arion_treasurebag",
+  "summon_item": "armageddon_mod:emerald_totem",
   "drops": [
     {
       "item": "armageddon_mod:the_emerald_wrath",

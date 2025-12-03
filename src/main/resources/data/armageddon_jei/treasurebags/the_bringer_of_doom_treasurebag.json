@@ -1,5 +1,6 @@
 {
   "bag_item": "armageddon_mod:the_bringer_of_doom_treasure_bag",
+  "summon_item": "armageddon_mod:the_key_of_doom",
   "drops": [
     {
       "item": "armageddon_mod:sealed_bottle",

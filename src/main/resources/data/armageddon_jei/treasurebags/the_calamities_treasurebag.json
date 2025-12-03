@@ -1,5 +1,6 @@
 {
   "bag_item": "armageddon_mod:the_calamities_treasure_bag",
+  "summon_item": "armageddon_mod:sigil_of_calamity",
   "drops": [
     {
       "item": "minecraft:golden_apple",

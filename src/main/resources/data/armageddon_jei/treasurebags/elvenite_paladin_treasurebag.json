@@ -1,5 +1,6 @@
 {
   "bag_item": "armageddon_mod:elvenite_paladin_treasure_bag",
+  "summon_item": "armageddon_mod:titan_insigna",
   "drops": [
     {
       "item": "armageddon_mod:the_titans_oath",

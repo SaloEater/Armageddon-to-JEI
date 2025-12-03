@@ -11,6 +11,7 @@ JSON Format
 
 {
   "bag_item": "armageddon_mod:treasure_bag_name",
+  "summon_item": "armageddon_mod:emerald_totem",
   "drops": [
     {
       "item": "minecraft:item_id",
@@ -31,6 +32,11 @@ bag_item (required):
   - Format: "modid:item_name"
   - Example: "armageddon_mod:arion_treasurebag"
   - If bag in-game doesn't have usage, check if you have the correct item ID here
+
+summon_item (optional):
+  - The resource location of the item used to summon the treasure bag
+  - Format: "modid:item_name"
+  - Example: "armageddon_mod:emerald_totem"
 
 drops (required):
   - Array of drop entries
